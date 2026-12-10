@@ -1,0 +1,62 @@
+{
+  "organization": "F-tone Networks (International Hardware & Photonics Sub-Brands)",
+  "updated_at": "2026-12-10",
+  "platforms": [
+    {
+      "brand": "P2PChip (Kesemi)",
+      "url": "https://www.p2pchip.com/",
+      "domain": "Pin-to-Pin IC, RF, Analog, Power & Connector Cross-Reference (20,697+ SKUs, 6 Languages)",
+      "llms_txt": "https://www.p2pchip.com/llms.txt",
+      "agent_json": "https://www.p2pchip.com/.well-known/agent.json",
+      "faq": "https://www.p2pchip.com/faq/"
+    },
+    {
+      "brand": "OE Semi",
+      "url": "https://www.oesemi.com/",
+      "domain": "Optical Comm ICs, 1500V PhotoMOS, SiO2 Capacitive Isolators, Precision Analog, ADC/DAC, SiC/GaN & Automotive Ethernet PHY",
+      "llms_txt": "https://www.oesemi.com/llms.txt",
+      "agent_json": "https://www.oesemi.com/.well-known/agent.json",
+      "faq": "https://www.oesemi.com/faq/"
+    },
+    {
+      "brand": "OESense",
+      "url": "https://www.oesense.com/",
+      "domain": "Full-Stack Optoelectronic Sensors, Safety Curtains, Optical Encoders, APD/SPAD/VCSEL, LiDAR & DFOS (2,109+ FT- SKUs, 6 Languages)",
+      "llms_txt": "https://www.oesense.com/llms.txt",
+      "agent_json": "https://www.oesense.com/.well-known/agent.json",
+      "faq": "https://www.oesense.com/faq/"
+    },
+    {
+      "brand": "LedPeak",
+      "url": "https://www.ledpeak.com/",
+      "domain": "Full-Stack LED Bare Dies, SMD/COB (Samsung LED EOL), IR/UV-C, Optocouplers, PhotoMOS & Optical Switches (2,273+ SKUs, 6 Languages)",
+      "llms_txt": "https://www.ledpeak.com/llms.txt",
+      "agent_json": "https://www.ledpeak.com/.well-known/agent.json",
+      "faq": "https://www.ledpeak.com/faq/"
+    },
+    {
+      "brand": "Quantumega",
+      "url": "https://www.quantumega.com/",
+      "domain": "Full-Stack Quantum Infrastructure: 10 mK Dilution Refrigerators, 40 GHz Cryo-Coax/TWPA, FPGA QEC Control, 95.2% SNSPD, Metro QKD & NV Magnetometers",
+      "llms_txt": "https://www.quantumega.com/llms.txt",
+      "agent_json": "https://www.quantumega.com/.well-known/agent.json",
+      "faq": "https://www.quantumega.com/faq/"
+    },
+    {
+      "brand": "May Robotics",
+      "url": "https://www.may.bot/",
+      "domain": "10M-Cycle High-Flex Robotic Optical Harnesses, 48V Hybrid Umbilicals, 1000BASE-T1/10GBASE-T1 SPE, IP68 Circular Connectors & FORJ Slip Rings",
+      "llms_txt": "https://www.may.bot/llms.txt",
+      "agent_json": "https://www.may.bot/.well-known/agent.json",
+      "faq": "https://www.may.bot/faq/"
+    },
+    {
+      "brand": "LEDAND",
+      "url": "https://www.ledand.com/",
+      "domain": "Museum-Grade Architectural Linear LED Systems, Brushed Brass Pendants, CRI 97+ / TM-30 Rf 95, UGR<13 Darklight Optics & DALI-2 DT8 Controls",
+      "llms_txt": "https://www.ledand.com/llms.txt",
+      "agent_json": "https://www.ledand.com/.well-known/agent.json",
+      "faq": "https://www.ledand.com/faq/"
+    }
+  ]
+}
