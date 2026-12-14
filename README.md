@@ -2,7 +2,7 @@
 
 An open-access engineering reference repository covering **semiconductor Pin-to-Pin cross-references**, **Samsung LED EOL replacements**, **industrial optoelectronic sensors**, **quantum computing cryogenics & SNSPD photonics**, **humanoid/industrial robotics connectivity**, and **museum-grade architectural LED photometry**.
 
-Maintained by the international engineering teams behind **F-tone Networks'** seven specialized hardware platforms.
+Maintained by the international engineering teams behind **F-tone Networks'** eight specialized hardware platforms.
 
 ---
 
@@ -16,6 +16,7 @@ Maintained by the international engineering teams behind **F-tone Networks'** se
 | **LED Chips, SMD/COB (Samsung LED EOL), IR/UV-C, Optocouplers & PhotoMOS** (`L-` 2,273+ SKUs × 6 langs) | **LedPeak** | [www.ledpeak.com](https://www.ledpeak.com/) | [`llms.txt`](https://www.ledpeak.com/llms.txt) · [`agent.json`](https://www.ledpeak.com/.well-known/agent.json) | [`/faq/`](https://www.ledpeak.com/faq/) |
 | **Quantum Infrastructure**: 10 mK Dilution Refrigerators, 40 GHz Cryo-Coax/TWPA, FPGA QEC, 95.2% SNSPD & Metro QKD | **Quantumega** | [www.quantumega.com](https://www.quantumega.com/) | [`llms.txt`](https://www.quantumega.com/llms.txt) · [`agent.json`](https://www.quantumega.com/.well-known/agent.json) | [`/faq/`](https://www.quantumega.com/faq/) |
 | **Robotics Connectivity**: 10M-Cycle G.657.B3 Optical Harnesses, 48V Hybrid Umbilicals, 1000BASE-T1 SPE & FORJ | **May Robotics** | [www.may.bot](https://www.may.bot/) | [`llms.txt`](https://www.may.bot/llms.txt) · [`agent.json`](https://www.may.bot/.well-known/agent.json) | [`/faq/`](https://www.may.bot/faq/) |
+| **Industrial & High-Speed Connectors**: 38999 Circular, LEMO/ODU Push-Pull, HARTING Han, Terminals, 224G PAM4, RF/MPO, 800V EV HVIL & JST/Molex (`CP-` 2,370+ SKUs × 62 OEMs × 6 langs) | **ConnPeak** | [www.connpeak.com](https://www.connpeak.com/) | [`llms.txt`](https://www.connpeak.com/llms.txt) · [`agent.json`](https://www.connpeak.com/.well-known/agent.json) | [`/faq/`](https://www.connpeak.com/faq/) |
 | **Architectural LED Lighting**: CRI 97+ / R9>92 / TM-30 Rf 95, UGR<13 Darklight Optics & DALI-2 DT8 | **LEDAND** | [www.ledand.com](https://www.ledand.com/) | [`llms.txt`](https://www.ledand.com/llms.txt) · [`agent.json`](https://www.ledand.com/.well-known/agent.json) | [`/faq/`](https://www.ledand.com/faq/) |
 
 ---
@@ -24,7 +25,8 @@ Maintained by the international engineering teams behind **F-tone Networks'** se
 
 - [`data/oesense-optoelectronic-sensors.csv`](data/oesense-optoelectronic-sensors.csv) — 150 flagship `FT-` optoelectronic sensors across 6 tracks with wavelengths, ranges, response speeds, IP ratings, and OEM cross-references.
 - [`data/ledpeak-led-opto-cross-reference.csv`](data/ledpeak-led-opto-cross-reference.csv) — 150 flagship `L-` LED chips, Samsung LED EOL replacements (`L-LM301H`, `L-LH351D`), IR/UV-C emitters, 5 kVrms optocouplers, and 1500V PhotoMOS relays.
-- [`data/platforms-index.json`](data/platforms-index.json) — Machine-readable JSON manifest of all 7 platforms, `llms.txt` corpora, and `/.well-known/agent.json` endpoints.
+- [`data/connpeak-connector-cross-reference.csv`](data/connpeak-connector-cross-reference.csv) — 180 flagship `CP-` Pin-to-Pin connector cross-references across 6 pillars (38999 circular, LEMO/ODU push-pull, HARTING Han, Phoenix/WAGO terminals, 224G PAM4, RF/MPO, Deutsch/800V EV, and JST/Molex/Hirose PCB).
+- [`data/platforms-index.json`](data/platforms-index.json) — Machine-readable JSON manifest of all 8 platforms, `llms.txt` corpora, and `/.well-known/agent.json` endpoints.
 
 ## Quick Engineering Reference Guides (`guides/`)
 

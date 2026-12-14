@@ -1,6 +1,6 @@
 {
   "organization": "F-tone Networks (International Hardware & Photonics Sub-Brands)",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-14",
   "platforms": [
     {
       "brand": "P2PChip (Kesemi)",
@@ -57,6 +57,14 @@
       "llms_txt": "https://www.ledand.com/llms.txt",
       "agent_json": "https://www.ledand.com/.well-known/agent.json",
       "faq": "https://www.ledand.com/faq/"
+    },
+    {
+      "brand": "ConnPeak",
+      "url": "https://www.connpeak.com/",
+      "domain": "Pin-to-Pin Equivalent Industrial, 38999 Circular, Push-Pull, Heavy-Duty, AI 224G PAM4, RF/MPO, 800V EV HVIL & PCB Connectors (2,370+ CP- SKUs, 62 OEM Brands, 6 Languages)",
+      "llms_txt": "https://www.connpeak.com/llms.txt",
+      "agent_json": "https://www.connpeak.com/.well-known/agent.json",
+      "faq": "https://www.connpeak.com/faq/"
     }
   ]
 }
